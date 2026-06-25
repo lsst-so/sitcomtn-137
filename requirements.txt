@@ -1,1 +1,1 @@
-documenteer[technote]>=1.4.1
+documenteer[technote]>=2.4.0
